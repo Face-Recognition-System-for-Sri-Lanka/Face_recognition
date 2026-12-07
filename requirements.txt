@@ -1,0 +1,10 @@
+insightface>=0.7.3
+onnxruntime>=1.17        # use onnxruntime-gpu instead for CUDA
+opencv-python-headless
+numpy
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+pytest
+httpx
